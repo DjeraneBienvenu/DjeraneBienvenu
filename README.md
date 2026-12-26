@@ -2,10 +2,10 @@
 
 Étudiant en **Informatique** à l'UFR STGI (Montbéliard, France), actuellement à la recherche d'un **stage de 3 mois en informatique**.
 
-🌐 **Portfolio :** [assingardb.github.io](https://assingardb.github.io)  
+🌐 **Portfolio :** [djeranebienvenu.github.io](https://djeranebienvenu.github.io)  
 🌍 **Site web :** [rtvisionnaire.com](https://rtvisionnaire.com)  
 📧 **Contact :** bienvenu.djerane@edu.umlp.fr  
-📍 **Localisation :** Montbéliard, France (Permis B)
+📍 **Localisation :** Montbéliard, France
 
 ---
 
